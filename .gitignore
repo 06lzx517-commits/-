@@ -1,0 +1,15 @@
+# .gitignore 文件的内容
+
+# 忽略 Python 虚拟环境
+.venv/
+venv/
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略我们的秘密文件！
+.env
+
+# 忽略 Flask-Migrate 可能生成的本地数据库
+*.db
